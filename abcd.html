@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="stys.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>helo1</h1>
+    <div class="rootdiv" id="roottag">
+        <div>
+            asjac
+        </div>
+        <div>
+            aksbda
+        </div>
+        <div>
+            asjdahksd
+        </div>
+    </div>
+    <script >
+       let rootelem = document.getElementById("roottag");
+       let newtag = document.createElement("div");
+       newtag.innerText="newly added";
+       rootelem.appendChild(newtag);
+    </script>
+        
+</body>
+</html>
